@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-dark-900 text-white;
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgba(236, 72, 153, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 40% 40%, rgba(59, 130, 246, 0.15) 0%, transparent 50%);
+  }
+}
+
+@layer components {
+  .birthday-card {
+    @apply bg-white/10 backdrop-blur-sm border-2 border-white/20 rounded-2xl p-6 shadow-xl;
+  }
+  
+  .birthday-button {
+    @apply w-full bg-white/20 backdrop-blur-sm border-2 border-white/30 text-white py-4 px-6 rounded-2xl text-lg font-bold 
+           hover:bg-white/30 transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-pink-400 via-purple-400 to-blue-400 bg-clip-text text-transparent;
+  }
+}

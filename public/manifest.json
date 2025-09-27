@@ -1,0 +1,27 @@
+{
+  "name": "Ann's 30th Birthday Trivia Party",
+  "short_name": "Ann's Birthday",
+  "description": "Join Ann's epic 30th birthday celebration with multiplayer trivia fun!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["games", "entertainment", "celebration"],
+  "lang": "en",
+  "dir": "ltr"
+}
